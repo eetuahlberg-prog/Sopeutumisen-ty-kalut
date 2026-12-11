@@ -1,0 +1,194 @@
+[
+  {
+    "width": 1440,
+    "label": "home",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "kunta-profile",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "kunta-actions",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "kunta-plan",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "kunta-example-profile",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "kunta-sources",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "kunta-accessibility",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "yritys-profile",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "yritys-0",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "yritys-1",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "yritys-2",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "yritys-3",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "yritys-4",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "yritys-sources",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "yritys-accessibility",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "label": "accessibility-statement",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "home",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "kunta-profile",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "kunta-actions",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "kunta-plan",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "kunta-example-profile",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "kunta-sources",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "kunta-accessibility",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "yritys-profile",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "yritys-0",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "yritys-1",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "yritys-2",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "yritys-3",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "yritys-4",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "yritys-sources",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "yritys-accessibility",
+    "violations": [],
+    "overflow": false
+  },
+  {
+    "width": 320,
+    "label": "accessibility-statement",
+    "violations": [],
+    "overflow": false
+  }
+]

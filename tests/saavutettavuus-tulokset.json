@@ -1,0 +1,500 @@
+[
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Sopeutumisen työkalut",
+      "Kunnille",
+      "Yrityksille"
+    ],
+    "active": "",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "home",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Mitkä ilmastonmuutoksen vaikutukset koskevat kuntaanne?",
+      "toimea tarkasteltavaksi"
+    ],
+    "active": "",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "kunta-profile",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Poimi olennaiset. Tarkista perustelut.",
+      "valittua toimea"
+    ],
+    "active": "view-heading",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "kunta-actions",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Sopeutumisen toimenpiteet",
+      "toimea suunnitelmassa"
+    ],
+    "active": "control-data-edit-I01-data-key-text-0",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "kunta-plan",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Mitkä ilmastonmuutoksen vaikutukset koskevat kuntaanne?",
+      "toimea tarkasteltavaksi"
+    ],
+    "active": "view-heading",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "kunta-example-profile",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Jokaisella toimella on jälki tiekarttaan."
+    ],
+    "active": "control-sources-0",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "kunta-sources",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Saavutettavuus"
+    ],
+    "active": "view-heading",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "kunta-accessibility",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Mistä yrityksesi toiminta riippuu?"
+    ],
+    "active": "",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "yritys-profile",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Mistä yrityksesi toiminta riippuu?"
+    ],
+    "active": "view-title",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "yritys-0",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Mitkä sää- ja ilmasto-olosuhteet voivat häiritä yrityksesi toimintaa?"
+    ],
+    "active": "view-title",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "yritys-1",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Kuinka suuri vaikutus olisi yritykselle?"
+    ],
+    "active": "view-title",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "yritys-2",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Valitse enintään kolme ensimmäistä toimea"
+    ],
+    "active": "view-title",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "yritys-3",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Tee arvioinnista ensimmäinen toimintalista",
+      "Luontomatkailuyritys (esimerkki)"
+    ],
+    "active": "view-title",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "yritys-4",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Lähteet ja arviointitapa"
+    ],
+    "active": "view-title",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "yritys-sources",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Saavutettavuus ja tietojen käsittely"
+    ],
+    "active": "view-title",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "yritys-accessibility",
+    "viewport": 1440
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Saavutettavuusseloste",
+      "Saavutettavuuden tila",
+      "Ei-saavutettava sisältö",
+      "Käyttö ja vaihtoehtoinen asiointi",
+      "Palaute ja yhteystiedot"
+    ],
+    "active": "",
+    "spacingScroll": 1440,
+    "text200Scroll": 1440,
+    "label": "statement",
+    "viewport": 1440
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Sopeutumisen työkalut",
+      "Kunnille",
+      "Yrityksille"
+    ],
+    "active": "",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "home",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Mitkä ilmastonmuutoksen vaikutukset koskevat kuntaanne?",
+      "toimea tarkasteltavaksi"
+    ],
+    "active": "",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "kunta-profile",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Poimi olennaiset. Tarkista perustelut.",
+      "valittua toimea"
+    ],
+    "active": "view-heading",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "kunta-actions",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Sopeutumisen toimenpiteet",
+      "toimea suunnitelmassa"
+    ],
+    "active": "control-data-edit-I01-data-key-text-0",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "kunta-plan",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Mitkä ilmastonmuutoksen vaikutukset koskevat kuntaanne?",
+      "toimea tarkasteltavaksi"
+    ],
+    "active": "view-heading",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "kunta-example-profile",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Jokaisella toimella on jälki tiekarttaan."
+    ],
+    "active": "control-sources-0",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "kunta-sources",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Valitse teille sopivatsopeutumistoimet.",
+      "Saavutettavuus"
+    ],
+    "active": "view-heading",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "kunta-accessibility",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Mistä yrityksesi toiminta riippuu?"
+    ],
+    "active": "",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "yritys-profile",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Mistä yrityksesi toiminta riippuu?"
+    ],
+    "active": "view-title",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "yritys-0",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Mitkä sää- ja ilmasto-olosuhteet voivat häiritä yrityksesi toimintaa?"
+    ],
+    "active": "view-title",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "yritys-1",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Kuinka suuri vaikutus olisi yritykselle?"
+    ],
+    "active": "view-title",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "yritys-2",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Valitse enintään kolme ensimmäistä toimea"
+    ],
+    "active": "view-title",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "yritys-3",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Tee arvioinnista ensimmäinen toimintalista",
+      "Luontomatkailuyritys (esimerkki)"
+    ],
+    "active": "view-title",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "yritys-4",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Lähteet ja arviointitapa"
+    ],
+    "active": "view-title",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "yritys-sources",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Yrityksen ilmastoriskit",
+      "Saavutettavuus ja tietojen käsittely"
+    ],
+    "active": "view-title",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "yritys-accessibility",
+    "viewport": 320
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "duplicateIds": [],
+    "images": [],
+    "headings": [
+      "Saavutettavuusseloste",
+      "Saavutettavuuden tila",
+      "Ei-saavutettava sisältö",
+      "Käyttö ja vaihtoehtoinen asiointi",
+      "Palaute ja yhteystiedot"
+    ],
+    "active": "",
+    "spacingScroll": 320,
+    "text200Scroll": 320,
+    "label": "statement",
+    "viewport": 320
+  }
+]

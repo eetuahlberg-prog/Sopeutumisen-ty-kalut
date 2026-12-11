@@ -1,79 +1,72 @@
 # Sopeutumisen työkalut
 
-**Sopeutumisen työkalut** on Pohjois-Karjalan maakuntaliiton Ilmastovisio-hankkeessa toteutettu verkkosivusto kuntien ja yritysten ilmastonmuutokseen sopeutumisen tueksi. Yhteiseltä aloitussivulta pääsee kahteen itsenäiseen arviointi- ja suunnittelutyökaluun.
+Pohjois-Karjalan maakuntaliiton Ilmastovisio-hankkeen verkkotyökalut kuntien ja yritysten ilmastonmuutokseen sopeutumisen tueksi.
 
-> Työkalut auttavat kuntia ja yrityksiä tunnistamaan omaan toimintaansa vaikuttavia ilmastoriskejä ja löytämään käytännön toimenpiteitä niihin varautumiseksi.
+**[Avaa työkalut](https://eetuahlberg-prog.github.io/Sopeutumisen-ty-kalut/)**
 
-## Sisältö
-
-| Työkalu | Käyttötarkoitus | Osoite sivustolla |
+| Työkalu | Käyttö | Viennit |
 | --- | --- | --- |
-| **Kunnille** | Kunnan sopeutumistarpeiden kartoittaminen ja tilanteeseen sopivien toimenpiteiden kokoaminen suunnitelmaksi. Toimenpidepohja perustuu Pohjois-Karjalan ilmastonmuutokseen sopeutumisen tiekarttaan ja seutukuntaliitteeseen (2025). | [`/kunta/`](kunta/) |
-| **Yrityksille** | Yrityksen sää- ja ilmastoriippuvuuksien, liiketoimintaan vaikuttavien riskien ja nykyisen varautumisen arviointi sekä ensitoimien kokoaminen toimintalistaksi. | [`/yritys/`](yritys/) |
+| [Kuntien sopeutuminen (2.1.1)](kunta/) | Kunnan tilanteen kartoitus, 65 toimenpiteen pankki ja oman suunnitelman kokoaminen. Pohjana maakunnan sopeutumisen tiekartta ja seutukuntaliite (2025). | TXT, CSV ja selaimen tulostus / PDF |
+| [Yrityksen ilmastoriskit (1.2.1)](yritys/) | Toiminnan riippuvuudet, 18 arviointikysymystä ja enintään kolmen ensitoimen lista. | XLSX, TXT ja selaimen tulostus / PDF |
 
-Kuntien työkalusta voi viedä suunnitelman teksti- tai CSV-tiedostona ja tulostaa sen PDF:ksi. Yritystyökalusta voi tallentaa toimintalistan Excel-, teksti- tai PDF-muodossa. Molemmissa työkaluissa on esimerkkitilanne kokeilua varten. Yritystyökalun versio on **1.2**, ja sen toimialavalinnan ehdotukset voidaan päivittää vaihtamalla toimialaa tai palauttamalla oletusehdotukset.
+Kummassakin työkalussa on kuvitteellinen esimerkki. Ehdotukset tukevat valmistelua eivätkä korvaa kohdekohtaista riskien arviointia. Yritystyökalu ei laske riskien todennäköisyyksiä tai päästöjä.
 
-## Käyttö ja tietojen käsittely
+## Vastaukset ja tietosuoja
 
-Sivusto toimii selaimessa ilman kirjautumista. Käyttäjän vastauksia ei lähetetä palvelimelle tai tallenneta tietokantaan. Arvion tiedot säilyvät vain kyseisen työkalun avoimessa selainistunnossa: sivun sulkeminen, päivittäminen tai paluu aloitussivulle hävittää keskeneräiset tiedot. Suunnitelma tai toimintalista kannattaa siis tallentaa ennen poistumista.
+- Vastaukset käsitellään vain avoimen sivun muistissa. Ne eivät siirry palvelimelle.
+- Sivun päivittäminen, sulkeminen tai poistuminen työkalusta voi hävittää vastaukset. Tallenna tulos tiedostoksi ennen poistumista. Vientitiedostoa ei voi tuoda takaisin jatkomuokkausta varten.
+- Sovellus ei käytä evästeitä, analytiikkaa, käyttäjätilejä tai pysyvää selaintallennusta.
+- Fontit ovat laitteen omia fontteja (Corbel, Segoe UI, Arial). Google Fontsia tai muita ulkoisia fonttipalveluja ei käytetä.
+- HTML-sivujen Content Security Policy rajaa resurssilataukset omaan alkuperään ja estää sovelluksen verkkoyhteydet (`connect-src 'none'`). Ulkoiset lähdelinkit avautuvat käyttäjän valitessa ne.
+- Julkaisupalvelu käsittelee sivulatausten teknisiä tietoja omien käytäntöjensä mukaisesti. Sovelluksen tiedonkäsittelyä koskevat kuvaukset eivät tarkoita, ettei palvelin pitäisi lokeja.
 
-Työkalut tukevat alustavaa arviointia ja toimenpiteiden valmistelua. Ne eivät korvaa yksityiskohtaista, kohdekohtaista ilmastoriskien selvitystä tai asiantuntija-arviota.
+## Paikallinen käyttö
 
-## Tekninen rakenne
+Sivusto on tavallista HTML:ää, CSS:ää ja JavaScriptiä. Käännösvaihetta, sovelluspalvelinta tai tuotannon JavaScript-riippuvuuksia ei ole.
 
-Sivusto on toteutettu tavallisilla HTML-, CSS- ja JavaScript-tiedostoilla. Erillistä sovelluspalvelinta, tietokantaa, kirjautumispalvelua tai ohjelmiston käännösvaihetta ei tarvita. Molemmat työkalut toimivat saman verkkotunnuksen alihakemistoissa ja käyttävät omia ohjelma- ja aineistotiedostojaan.
-
-```text
-index.html                    Yhteinen aloitussivu
-style.css                     Aloitussivun ulkoasu
-assets/                       Aloitussivun kuvat ja logot
-kunta/                        Kuntien työkalu (HTML, CSS, JS, aineisto)
-yritys/                       Yritysten työkalu (HTML, CSS, JS, aineisto, Excel-vienti)
-shared/tool-header.css         Molempien työkalujen yhteinen ylätunniste ja huomautustyylit
-shared/typography.css          Molempien työkalujen yhteiset fonttikoot
-yritys/theme.css               Yritysten sininen väriteema
-yritys/research/              Yritystyökalun lähdeaineisto ja testit
-GITHUB-JULKAISUOHJE.md        GitHub Pages -julkaisuohje
-TESTAUS.txt                   Julkaisun jälkeinen tarkistuslista
-.nojekyll                     GitHub Pages -asetustiedosto
+```sh
+python3 -m http.server 8000
 ```
 
-Aloitussivun ulkoasussa käytetään Pohjois-Karjalan, Ilmastovision ja Euroopan unionin tunnuksia sekä metsätaustakuvaa. Työkalujen yläpalkit jakavat saman HTML-rakenteen ja `shared/tool-header.css`-tyylitiedoston. Sivuston käyttöliittymä on suomenkielinen.
+Avaa `http://localhost:8000/`. Suhteelliset polut tukevat sekä GitHub Pagesin projektipolkua että oman verkkotunnuksen juurta.
 
-## Julkaisu ja ylläpito
+## Testit
 
-Sivusto julkaistaan **yhtenä GitHub Pages -sivustona**. Julkaisun vaiheet on kuvattu tiedostossa **[GITHUB-JULKAISUOHJE.md](GITHUB-JULKAISUOHJE.md)**. Julkaisun toimivuuden tarkistamiseen on erillinen **[TESTAUS.txt](TESTAUS.txt)**.
+Aineiston, arviointilogiikan ja vientien perustarkistukset toimivat Node.js:llä ilman pakettien asennusta:
 
-Aloitussivun sisältöä muokataan juurihakemiston `index.html`- ja `style.css`-tiedostoissa. Kuntien ja yritysten työkaluja päivitetään niiden omissa `kunta/`- ja `yritys/`-hakemistoissa. Tiedostonimet ovat osin samoja, mutta työkalujen ohjelmakoodi ja aineistot eivät ole keskenään vaihdettavia. Päivityksissä on säilytettävä myös työkalujen paluulinkit yhteiselle aloitussivulle. Yhteisen ylätunnisteen tyyliä muokataan `shared/tool-header.css`-tiedostossa.
+```sh
+node yritys/research/check.mjs
+node yritys/research/check-industry.mjs
+node yritys/research/check-exports.mjs
+```
 
-Yritystyökalun arviointimenetelmää, tietolähteitä ja rajauksia käsitellään tarkemmin dokumentissa **[Lähteet ja rakenne](yritys/research/LAHTEET-JA-RAKENNE.md)**.
+Selaintestit tarkistavat näppäimistökohdistuksen, näkymät, viennit, ulkoiset resurssipyynnöt ja automaattisesti havaittavat saavutettavuusvirheet. Kehitysriippuvuuksia ei ladata verkkosivuston käyttäjälle.
 
-## Toteutus ja rahoitus
+```sh
+npm ci
+npx playwright install chromium
+npm test
+npm run test:browser
+```
 
-Sivusto on toteutettu Pohjois-Karjalan maakuntaliiton **Ilmastovisio – Uutta kasvua ilmastotyöllä Pohjois-Karjalaan** -hankkeessa. Hanketta rahoitetaan Euroopan unionin oikeudenmukaisen siirtymän rahastosta (JTF).
+Valmiiksi asennetun Chromiumin voi määrittää muuttujalla `CHROMIUM_EXECUTABLE`. Julkaisun manuaaliset tarkistukset ovat tiedostossa [TESTAUS.txt](TESTAUS.txt). Automaattitesti ei korvaa ruudunlukija- tai PDF-rakennetarkistusta. Ajantasaiset tulokset ja vientien rajaukset: [TESTAUS.md](TESTAUS.md). Yritystyökalun XLSX-vienti sisältää nimetyt taulukot ilman yhdistettyjä soluja.
 
-## Vastuunrajaus
+## Rakenne ja ylläpito
 
-Työkalu on tarkoitettu alustavan arvioinnin ja suunnittelun tueksi. Sisältö ja toimenpide-ehdotukset voivat sisältää virheitä tai puutteita, eivätkä ne korvaa asiantuntija-arviota. Käyttäjän tulee tarkistaa tietojen ajantasaisuus ja ehdotusten soveltuvuus ennen päätöksentekoa. Pohjois-Karjalan maakuntaliitto ei vastaa työkalun käyttöön perustuvien päätösten seurauksista lain sallimissa rajoissa.
+| Tiedostot | Sisältö |
+| --- | --- |
+| `index.html`, `style.css`, `assets/` | Yhteinen aloitussivu |
+| `kunta/` | Kuntien näkymät, sovelluslogiikka ja toimenpideaineisto |
+| `yritys/` | Yritysten näkymät, arviointimalli ja Excel-vienti |
+| `shared/` | Yhteinen typografia, ylätunniste ja paluunavigointi |
+| `saavutettavuus.html` | Yhteinen saavutettavuusseloste ja palautekanava |
+| `tests/` | Sivuston selaintestit ja testitulokset |
+| `SAAVUTETTAVUUSARVIOINTI.md`, `TESTAUS.md` | Tekninen itsearviointi, testitulokset ja jatkotarkistukset |
+| `CHANGELOG.md` | Muutoshistoria |
+| `yritys/research/` | Yritystyökalun menetelmäkuvaus ja mallin testit |
 
-## Ulkoasu ja typografia
+[Saavutettavuusarviointi](SAAVUTETTAVUUSARVIOINTI.md) · [Testitulokset](TESTAUS.md) · [Julkaisuohje](GITHUB-JULKAISUOHJE.md) · [Ulkoasun ylläpito](docs/ULKOASU.md) · [Yritystyökalun menetelmä ja lähteet](yritys/research/LAHTEET-JA-RAKENNE.md) · [Julkaisuvalmistelun tarkistus](JULKAISUTARKISTUS.md)
 
-Kaikilla kolmella sivulla on ensisijaisena fonttina **Corbel**. Sitä käytetään
-käyttäjän laitteelta; Corbel-fonttitiedostoja ei jaella sivuston mukana. Jos
-fonttia ei ole asennettu, selain käyttää Segoe UI-, Arial- tai muuta
-järjestelmäfonttia. Kuntien ja yritysten työkalut käyttävät samaa
-`shared/typography.css`-tiedostossa määriteltyä typografista asteikkoa
-(leipäteksti, pääotsikot, väliotsikot, kysymystekstit ja valikot).
+**Ylläpito ja kaikki palaute:** Eetu Ahlberg, [eetu.ahlberg@pohjois-karjala.fi](mailto:eetu.ahlberg@pohjois-karjala.fi).
 
-- Kuntien työkalun pääväri: Pohjois-Karjalan punainen `#E4003A`.
-- Yritysten työkalun pääväri: sininen `#75C9DA`, RGB 117, 201, 218;
-  annettu painovärimääritys CMYK 55/0/15/0 ja PMS 630 C. Näyttökäytössä
-  käytetään nimenomaan annettua RGB/HEX-arvoa.
-- Yritystyökalun pienissä teksteissä ja aktiivisissa valinnoissa käytetään
-  tummempaa sinistä, jotta tekstin ja käyttöliittymäelementtien kontrasti
-  säilyy. Yläpalkkien mitat ovat samat molemmissa työkaluissa.
-
-Yhteiset fonttikoot määritellään tiedostossa `shared/typography.css` ja
-yläpalkkien rakenne `shared/tool-header.css`-tiedostossa. Yritystyökalun
-väriteema on erillisessä `yritys/theme.css`-tiedostossa. Näihin tiedostoihin
-tehdyt muutokset heijastuvat työkaluun sivuston uudelleenjulkaisun jälkeen.
+Toteutettu Pohjois-Karjalan maakuntaliiton **Ilmastovisio – Uutta kasvua ilmastotyöllä Pohjois-Karjalaan** -hankkeessa. Hanketta rahoitetaan Euroopan unionin oikeudenmukaisen siirtymän rahastosta (JTF).

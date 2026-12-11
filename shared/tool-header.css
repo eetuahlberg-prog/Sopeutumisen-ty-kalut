@@ -54,3 +54,24 @@ footer { flex-wrap:wrap; }
   .suite-nav { display:none!important; }
   .print-disclaimer { break-inside:avoid; }
 }
+
+/* Yhteinen paluunavigointi. */
+.suite-nav{background:#fff;border-bottom:1px solid #dadada}
+.suite-nav-inner{max-width:1480px;margin:0 auto;padding:10px 4%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.suite-nav-home{display:inline-flex;align-items:center;gap:10px;color:#a5002a;font-size:.9rem;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.suite-nav-home>span{font-size:1.25rem;line-height:1}
+.suite-nav-current{font-size:.82rem;color:#555}
+.suite-nav a:focus-visible{outline:3px solid #005d76;outline-offset:3px}
+@media(max-width:600px){.suite-nav-inner{padding:8px 16px}.suite-nav-current{display:none}}
+@media print{.suite-nav{display:none!important}}
+
+.feedback-links { flex-basis:100%; grid-column:1/-1; margin:0; overflow-wrap:anywhere; }
+.feedback-links a { display:inline; }
+
+/* Print-only visual emphasis; headings and lists retain native semantics. */
+.print-emphasis { font-weight:700; }
+@media print {
+  #printout .report h1 { font-size:17pt; margin:0 0 5px; letter-spacing:0; }
+  #printout .report h2 { font-size:12pt; border-bottom:2px solid #222; padding-bottom:5px; margin:10px 0 5px; break-after:avoid; }
+  #printout .report .missing-list { columns:1; }
+}

@@ -26,7 +26,7 @@ a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
 /* Metsakuva koko aloitusnakymaan; tumma kerros varmistaa tekstin erottumisen. */
 .hero {
   background-color: #253a2e;
-  background-image: linear-gradient(90deg, rgba(8, 21, 17, .87) 0%, rgba(9, 25, 20, .72) 50%, rgba(9, 21, 17, .54) 100%), url("./assets/metsa.jpg");
+  background-image: linear-gradient(90deg, rgba(8, 21, 17, .87) 0%, rgba(9, 25, 20, .72) 50%, rgba(9, 21, 17, .70) 100%), url("./assets/metsa.jpg");
   background-position: center, center 51%;
   background-size: cover;
   background-repeat: no-repeat;
@@ -66,11 +66,11 @@ h1 { max-width: 1000px; margin: 0 0 21px; font-size: clamp(2.8rem, 5.4vw, 4.7rem
 .arrow { font-size: 1.5rem; line-height: 1; }
 .note { margin: 23px 0 0; color: #f7f7f7; max-width: 1010px; font-size: .83rem; line-height: 1.65; }
 
-/* Yritysten kortti ennakoi itse työkalun vihreää tehosteväriä. */
-.tool-card--business { border-top-color: #ADB150; }
+/* Yritysten kortti ennakoi itse työkalun sinistä tehosteväriä. */
+.tool-card--business { border-top-color: #75C9DA; }
 .tool-card--business .card-kind,
 .tool-card--business .card-icon,
-.tool-card--business .card-action { color: #4A541A; }
+.tool-card--business .card-action { color: #12556B; }
 
 /* Valkoinen alareuna ja punainen rajaus. */
 .site-footer { background: #fff; border-top: 6px solid var(--red); }
@@ -121,4 +121,24 @@ h1 { max-width: 1000px; margin: 0 0 21px; font-size: clamp(2.8rem, 5.4vw, 4.7rem
   .lead, .eyebrow, .note { color: #111; }
   .tool-card { border: 1px solid #555; border-top: 5px solid #e4003a; box-shadow: none; break-inside: avoid; }
   .masthead, .site-footer { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+
+.feedback-links { max-width:1220px; margin:0 auto; padding:0 34px 24px; overflow-wrap:anywhere; }
+.document { max-width:900px; margin:0 auto; padding:32px 24px; overflow-wrap:anywhere; }
+.document h1 { font-size:clamp(2rem,5vw,3rem); letter-spacing:-.7px; }
+.document h2 { margin-top:32px; }
+.document li { margin-bottom:10px; }
+
+
+/* Tekstin suurentaminen ja käyttäjän omat tekstivälit. */
+body { min-width: 0; overflow-wrap: anywhere; }
+.tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tool-card, .hero-content, .card-head > *, .footer-inner > * { min-width: 0; }
+.card-icon { flex-shrink: 0; }
+.card-action { flex-wrap: wrap; }
+.partners { flex-wrap: wrap; max-width: 100%; }
+.eyebrow-line { flex-shrink: 0; }
+@media (max-width: 620px) {
+  .tool-grid { grid-template-columns: minmax(0, 1fr); }
+  .card-kind { flex: 1 1 0; }
 }

@@ -35,7 +35,7 @@ for(const [,path]of css.matchAll(/url\('([^']+)'\)/g))assert(fs.existsSync(new U
 assert(html.includes('lang="fi"')&&html.includes('aria-live="polite"'));
 const lum=color=>{const [r,g,b]=color.match(/../g).map(v=>parseInt(v,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b;};
 const contrast=(a,b)=>(Math.max(lum(a),lum(b))+.05)/(Math.min(lum(a),lum(b))+.05);
-for(const [a,b]of [['ffffff','e4003a'],['171717','f5f5f5'],['565656','ffffff'],['565656','f5f5f5'],['ad002c','ffffff'],['a4002a','fff0f4'],['5c4300','fff4d5'],['dddddd','171717']])assert(contrast(a,b)>=4.5,'text contrast');
+for(const [a,b]of [['132d38','75c9da'],['101d24','75c9da'],['171717','f5f5f5'],['565656','ffffff'],['565656','f5f5f5'],['12556b','ffffff'],['12556b','e6f6fa'],['5c4300','fff4d5'],['dddddd','171717']])assert(contrast(a,b)>=4.5,'text contrast');
 assert(contrast('777777','ffffff')>=3,'control border contrast');
 console.log('PASS: 18 questions, 26 actions, all source mappings, conditional branches, uncertainty/negative/complete states, snow vs ice, severity ordering, revised profile, output escaping, text/print exports, local assets and contrast pairs.');
 console.log('No browser, screen-reader or visual print audit performed.');

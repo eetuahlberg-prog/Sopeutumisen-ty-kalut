@@ -4,6 +4,8 @@ Yritysten työkalu on osa [Sopeutumisen työkalut](../README.md) -sivustoa. Sen 
 
 Työkalussa on toimialaan ja valittuihin riippuvuuksiin mukautuva arviointi. Se toimii alustavan riskienhallinnan ja keskustelun tukena, eikä korvaa yksityiskohtaista riskianalyysiä. Menetelmän lähdeperusta ja rajaukset kuvataan tiedostossa [LAHTEET-JA-RAKENNE.md](research/LAHTEET-JA-RAKENNE.md).
 
+Nykyinen käyttöliittymäversio: **1.2.1**. Tutkimushakemiston `rakenne.json` on 11.9.2026 päivätty historiallinen aineistokuvaus, ei sovelluksen nykyinen tietolähde. Käytössä oleva aineisto on `data.js`.
+
 ## Toiminnot
 
 - Yrityksen riippuvuuksien ja ilmastoon liittyvien häiriöiden arviointi.

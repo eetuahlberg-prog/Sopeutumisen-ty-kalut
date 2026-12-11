@@ -1,0 +1,12 @@
+{
+  "name": "sopeutumisen-tyokalut",
+  "private": true,
+  "scripts": {
+    "test": "node yritys/research/check.mjs && node yritys/research/check-industry.mjs && node yritys/research/check-exports.mjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.62.1"
+  }
+}

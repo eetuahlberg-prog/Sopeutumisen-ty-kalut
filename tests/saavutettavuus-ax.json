@@ -1,0 +1,2598 @@
+[
+  {
+    "view": "kunta-profile",
+    "nodes": [
+      {
+        "role": "status",
+        "name": "",
+        "properties": {
+          "live": "polite",
+          "atomic": true
+        }
+      },
+      {
+        "role": "heading",
+        "name": "Valitse teille sopivat sopeutumistoimet.",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Kokeile esimerkkikuntaa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "01 Kunnan tilanne",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "02 Sopivat toimet 6",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "03 Oma suunnitelma 0",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Lähteet ja kattavuus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Miten ehdotukset on muodostettu?",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Mitkä ilmastonmuutoksen vaikutukset koskevat kuntaanne?",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Katso sopivat toimet →",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "toimea tarkasteltavaksi",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Tutustu toimiin →",
+        "properties": {}
+      },
+      {
+        "role": "combobox",
+        "name": "Kunta",
+        "value": "Valitse kunta",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Haittaa on jo havaittu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Koskee kuntaa tai vaatii varautumista",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Ei tarvetta tällä hetkellä",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Haittaa on jo havaittu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Koskee kuntaa tai vaatii varautumista",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Ei tarvetta tällä hetkellä",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Haittaa on jo havaittu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Koskee kuntaa tai vaatii varautumista",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Ei tarvetta tällä hetkellä",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Haittaa on jo havaittu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Koskee kuntaa tai vaatii varautumista",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Ei tarvetta tällä hetkellä",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Haittaa on jo havaittu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Koskee kuntaa tai vaatii varautumista",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Ei tarvetta tällä hetkellä",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Haittaa on jo havaittu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Koskee kuntaa tai vaatii varautumista",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "○ Ei tarvetta tällä hetkellä",
+        "properties": {
+          "checked": "false"
+        }
+      }
+    ]
+  },
+  {
+    "view": "kunta-plan",
+    "nodes": [
+      {
+        "role": "status",
+        "name": "",
+        "properties": {
+          "live": "polite",
+          "atomic": true
+        }
+      },
+      {
+        "role": "heading",
+        "name": "Valitse teille sopivat sopeutumistoimet.",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Kokeile esimerkkikuntaa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "01 Kunnan tilanne",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "02 Sopivat toimet 32",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "03 Oma suunnitelma 3",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Lähteet ja kattavuus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Miten ehdotukset on muodostettu?",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Sopeutumisen toimenpiteet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Lisää toimia",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Lataa teksti (.txt)",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Vie taulukoksi (.csv)",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Tulosta / tallenna PDF",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Kopioi teksti",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "toimea suunnitelmassa",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Kartoita hulevesien ongelmat ja päivitä suunnitelma",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Poista: Kartoita hulevesien ongelmat ja päivitä suunnitelma",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Vähennä kunnan tilojen ylilämpenemistä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Poista: Vähennä kunnan tilojen ylilämpenemistä",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Kohdenna liukkaudentorjunta ja talvikunnossapito",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Poista: Kohdenna liukkaudentorjunta ja talvikunnossapito",
+        "properties": {}
+      },
+      {
+        "role": "combobox",
+        "name": "Kunnan valitsema eteneminen",
+        "value": "Aloitetaan ensin",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "combobox",
+        "name": "Nykytila",
+        "value": "Ei vielä arvioitu",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "textbox",
+        "name": "Kirjaus ilmastosuunnitelmaan",
+        "value": "Saavutettavuustesti - kunnan oma toimi",
+        "properties": {
+          "focused": true
+        }
+      },
+      {
+        "role": "textbox",
+        "name": "Kunnan oma perustelu / päätöksen peruste",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Kohde ja omistus / paikallinen rajaus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Vastuutaho ja kumppanit · tarkista ehdotus",
+        "value": "Tekninen toimi / tilapalvelut / kaavoitus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Toteutusaikataulu",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Resurssit ja rahoitus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Seuranta / mittari · muokkaa ehdotusta",
+        "value": "Kartoitus valmis; priorisoitujen kohteiden toteutumisaste.",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Lähtötilanne ja tavoitetaso",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Seuraava tarkistusajankohta",
+        "properties": {}
+      },
+      {
+        "role": "combobox",
+        "name": "Kunnan valitsema eteneminen",
+        "value": "Aloitetaan ensin",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "combobox",
+        "name": "Nykytila",
+        "value": "Ei vielä arvioitu",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "textbox",
+        "name": "Kirjaus ilmastosuunnitelmaan",
+        "value": "Selvitetään koulujen, päiväkotien ja muiden kunnan tilojen lämpöolot ja toteutetaan kohdekohtaiset viilennysratkaisut.",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Kunnan oma perustelu / päätöksen peruste",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Kohde ja omistus / paikallinen rajaus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Vastuutaho ja kumppanit · tarkista ehdotus",
+        "value": "Tekninen toimi / tilapalvelut / kaavoitus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Toteutusaikataulu",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Resurssit ja rahoitus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Seuranta / mittari · muokkaa ehdotusta",
+        "value": "Arvioidut ja korjatut tilat; ylilämpenemisen kesto sovitulla mittarilla.",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Lähtötilanne ja tavoitetaso",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Seuraava tarkistusajankohta",
+        "properties": {}
+      },
+      {
+        "role": "combobox",
+        "name": "Kunnan valitsema eteneminen",
+        "value": "Aloitetaan ensin",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "combobox",
+        "name": "Nykytila",
+        "value": "Ei vielä arvioitu",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "textbox",
+        "name": "Kirjaus ilmastosuunnitelmaan",
+        "value": "Tarkistetaan katujen ja kulkureittien talvikunnossapidon palvelutaso, kalusto ja resurssit. Painotetaan turvallisia koulumatkoja ja palveluyhteyksiä.",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Kunnan oma perustelu / päätöksen peruste",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Kohde ja omistus / paikallinen rajaus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Vastuutaho ja kumppanit · tarkista ehdotus",
+        "value": "Tekninen toimi ja asianomaiset tienpitäjät",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Toteutusaikataulu",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Resurssit ja rahoitus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Seuranta / mittari · muokkaa ehdotusta",
+        "value": "Sovitun palvelutason toteutuminen; liukkauspalautteet ja tapaturmatiedot saatavuuden mukaan.",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Lähtötilanne ja tavoitetaso",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Seuraava tarkistusajankohta",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "view": "kunta-sources",
+    "nodes": [
+      {
+        "role": "status",
+        "name": "",
+        "properties": {
+          "live": "polite",
+          "atomic": true
+        }
+      },
+      {
+        "role": "heading",
+        "name": "Valitse teille sopivat sopeutumistoimet.",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Kokeile esimerkkikuntaa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "01 Kunnan tilanne",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "02 Sopivat toimet 32",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "03 Oma suunnitelma 3",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Lähteet ja kattavuus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Miten ehdotukset on muodostettu?",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Jokaisella toimella on jälki tiekarttaan.",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Miten kohdentaminen toimii?",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Mikä on lähdettä, mikä soveltamista?",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Seutukuntien lähtökohdat",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Lähteen ja toimenpidepankin vastaavuus",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Seurannassa erotetaan toteutus ja vaikutus",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Kuntien esimerkit kuvaavat vuotta 2025",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Joensuun seutukunta",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Keski-Karjala",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Pielisen Karjala",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Maa- ja metsätalous · Sateisuus ja sadannan lisääntyminen T5-MM-1",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Maa- ja metsätalous · Talviolosuhteiden muutos T5-MM-2",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Maa- ja metsätalous · Myrskyjen vaikutukset T5-MM-3",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Maa- ja metsätalous · Lämpötilan nousu T5-MM-4",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Maa- ja metsätalous · Luontokato / monimuotoisuuden heikentyminen T5-MM-5",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Liikenne · Sateisuus ja sadannan lisääntyminen T5-LI-1",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Liikenne · Talviolosuhteiden muutos T5-LI-2",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Liikenne · Myrskyjen vaikutukset T5-LI-3",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Liikenne · Lämpötilan nousu T5-LI-4",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Liikenne · Luontokato / monimuotoisuuden heikentyminen T5-LI-5",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Väestö / hyvinvointi · Sateisuus ja sadannan lisääntyminen T5-HY-1",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Väestö / hyvinvointi · Talviolosuhteiden muutos T5-HY-2",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Väestö / hyvinvointi · Myrskyjen vaikutukset T5-HY-3",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Väestö / hyvinvointi · Lämpötilan nousu T5-HY-4",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Väestö / hyvinvointi · Luontokato / monimuotoisuuden heikentyminen T5-HY-5",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Rakennettu infra · Sateisuus ja sadannan lisääntyminen T5-RA-1",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Rakennettu infra · Talviolosuhteiden muutos T5-RA-2",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Rakennettu infra · Myrskyjen vaikutukset T5-RA-3",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Rakennettu infra · Lämpötilan nousu T5-RA-4",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Rakennettu infra · Luontokato / monimuotoisuuden heikentyminen T5-RA-5",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Energia · Sateisuus ja sadannan lisääntyminen T5-EN-1",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Energia · Talviolosuhteiden muutos T5-EN-2",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Energia · Myrskyjen vaikutukset T5-EN-3",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Energia · Lämpötilan nousu T5-EN-4",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Energia · Luontokato / monimuotoisuuden heikentyminen T5-EN-5",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Vesistöt · Sateisuus ja sadannan lisääntyminen T5-VE-1",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Vesistöt · Talviolosuhteiden muutos T5-VE-2",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Vesistöt · Myrskyjen vaikutukset T5-VE-3",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Vesistöt · Lämpötilan nousu T5-VE-4",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Vesistöt · Luontokato / monimuotoisuuden heikentyminen T5-VE-5",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Matkailu ja virkistys · Sateisuus ja sadannan lisääntyminen T5-MA-1",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Matkailu ja virkistys · Talviolosuhteiden muutos T5-MA-2",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Matkailu ja virkistys · Myrskyjen vaikutukset T5-MA-3",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Matkailu ja virkistys · Lämpötilan nousu T5-MA-4",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Matkailu ja virkistys · Luontokato / monimuotoisuuden heikentyminen T5-MA-5",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Luontoympäristö · Sateisuus ja sadannan lisääntyminen T5-LU-1",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Luontoympäristö · Talviolosuhteiden muutos T5-LU-2",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Luontoympäristö · Myrskyjen vaikutukset T5-LU-3",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Luontoympäristö · Lämpötilan nousu T5-LU-4",
+        "properties": {}
+      },
+      {
+        "role": "rowheader",
+        "name": "Luontoympäristö · Luontokato / monimuotoisuuden heikentyminen T5-LU-5",
+        "properties": {}
+      },
+      {
+        "role": "columnheader",
+        "name": "Lähteen sisältö",
+        "properties": {}
+      },
+      {
+        "role": "columnheader",
+        "name": "Toimenpidekortit",
+        "properties": {}
+      },
+      {
+        "role": "columnheader",
+        "name": "Lähdesivut",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A01 · Vahvista peltojen kasvukuntoa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A02 · Kokeile muuttuviin oloihin sopivia viljelykasveja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A03 · Yhdistä kastelu, kuivatus ja vesien suojelu",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A06 · Edistä maa- ja metsätalouden sopeutumistiedon saatavuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M04 · Kehitä korjuuta roudattomiin oloihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L02 · Vahvista alempaa tieverkkoa ja yksityisteitä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N01 · Turvaa elinympäristöt ja niiden yhteydet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V05 · Suunnittele vedet koko valuma-alueella",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M05 · Selvitä vakuutusturva ja vahinkoihin varautuminen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M01 · Monipuolista kunnan metsiä kasvupaikan mukaan",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M02 · Sovita metsänhoidon menetelmät ja ajoitus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M04 · Kehitä korjuuta roudattomiin oloihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A01 · Vahvista peltojen kasvukuntoa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A02 · Kokeile muuttuviin oloihin sopivia viljelykasveja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A04 · Vahvista kasvitautien ja tuholaisten hallintaa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A05 · Varmista kotieläintuotannon toiminta äärioloissa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M05 · Selvitä vakuutusturva ja vahinkoihin varautuminen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N01 · Turvaa elinympäristöt ja niiden yhteydet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N03 · Kartoita ja torju haitallisia vieraslajeja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V05 · Suunnittele vedet koko valuma-alueella",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M01 · Monipuolista kunnan metsiä kasvupaikan mukaan",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M02 · Sovita metsänhoidon menetelmät ja ajoitus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M03 · Kartoita metsätuhot ja sovi jälkitoimista",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M05 · Selvitä vakuutusturva ja vahinkoihin varautuminen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A02 · Kokeile muuttuviin oloihin sopivia viljelykasveja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A03 · Yhdistä kastelu, kuivatus ja vesien suojelu",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A04 · Vahvista kasvitautien ja tuholaisten hallintaa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M01 · Monipuolista kunnan metsiä kasvupaikan mukaan",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M02 · Sovita metsänhoidon menetelmät ja ajoitus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M04 · Kehitä korjuuta roudattomiin oloihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N01 · Turvaa elinympäristöt ja niiden yhteydet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N03 · Kartoita ja torju haitallisia vieraslajeja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M01 · Monipuolista kunnan metsiä kasvupaikan mukaan",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A01 · Vahvista peltojen kasvukuntoa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A02 · Kokeile muuttuviin oloihin sopivia viljelykasveja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A04 · Vahvista kasvitautien ja tuholaisten hallintaa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A06 · Edistä maa- ja metsätalouden sopeutumistiedon saatavuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L01 · Kohdenna liukkaudentorjunta ja talvikunnossapito",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L02 · Vahvista alempaa tieverkkoa ja yksityisteitä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L03 · Tarkista tierummut ja väylien kuivatus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L04 · Sovi myrskytuhojen raivauksesta ja saavutettavuudesta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I01 · Kartoita hulevesien ongelmat ja päivitä suunnitelma",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I02 · Viivytä ja ohjaa hulevesiä turvallisesti",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I08 · Suunnittele lumen varastointi ja sulamisvesien hallinta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L01 · Kohdenna liukkaudentorjunta ja talvikunnossapito",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L03 · Tarkista tierummut ja väylien kuivatus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I08 · Suunnittele lumen varastointi ja sulamisvesien hallinta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I09 · Sovita ylläpito vaihteleviin sääoloihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I02 · Viivytä ja ohjaa hulevesiä turvallisesti",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V06 · Arvioi tulvasuojauksen tarve ja vaikutukset",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L04 · Sovi myrskytuhojen raivauksesta ja saavutettavuudesta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L05 · Hyödynnä säävaroituksia kunnossapidossa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I01 · Kartoita hulevesien ongelmat ja päivitä suunnitelma",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I02 · Viivytä ja ohjaa hulevesiä turvallisesti",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L03 · Tarkista tierummut ja väylien kuivatus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V06 · Arvioi tulvasuojauksen tarve ja vaikutukset",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I07 · Vähennä tuulen ja lumikuormien haittoja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L01 · Kohdenna liukkaudentorjunta ja talvikunnossapito",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I09 · Sovita ylläpito vaihteleviin sääoloihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N03 · Kartoita ja torju haitallisia vieraslajeja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N04 · Ehkäise vieraslajien leviäminen maamassojen mukana",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N06 · Ota asukkaat mukaan luonnonhoitoon",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H02 · Sovi terveyspalvelujen varautumisen liittymäkohdat",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H03 · Tue liikkumista ja yhteisöllisyyttä ympäri vuoden",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V01 · Turvaa varavesi ja vedenjakelu häiriöissä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V02 · Suojaa veden laatu ja vedenottamot",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I02 · Viivytä ja ohjaa hulevesiä turvallisesti",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H01 · Huomioi haavoittuvat asukkaat häiriötilanteissa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H04 · Paranna pimeän ajan valaistusta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L05 · Hyödynnä säävaroituksia kunnossapidossa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V01 · Turvaa varavesi ja vedenjakelu häiriöissä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V03 · Pidä hulevedet erillään jätevesistä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H05 · Varaudu luonnossa liikkumisen terveysriskeihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H01 · Huomioi haavoittuvat asukkaat häiriötilanteissa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H02 · Sovi terveyspalvelujen varautumisen liittymäkohdat",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I07 · Vähennä tuulen ja lumikuormien haittoja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L04 · Sovi myrskytuhojen raivauksesta ja saavutettavuudesta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H02 · Sovi terveyspalvelujen varautumisen liittymäkohdat",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I05 · Vähennä kunnan tilojen ylilämpenemistä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I06 · Lisää varjoa ja elinvoimaista kasvillisuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H03 · Tue liikkumista ja yhteisöllisyyttä ympäri vuoden",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N06 · Ota asukkaat mukaan luonnonhoitoon",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I06 · Lisää varjoa ja elinvoimaista kasvillisuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "G02 · Varaa resurssit ja vertaile kustannuksia",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I01 · Kartoita hulevesien ongelmat ja päivitä suunnitelma",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I02 · Viivytä ja ohjaa hulevesiä turvallisesti",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I03 · Ota sopeutuminen kaavoitukseen ja rakentamisen ohjaukseen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I04 · Suojaa rakennukset kosteudelta ja sään rasituksilta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I06 · Lisää varjoa ja elinvoimaista kasvillisuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V03 · Pidä hulevedet erillään jätevesistä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V06 · Arvioi tulvasuojauksen tarve ja vaikutukset",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I08 · Suunnittele lumen varastointi ja sulamisvesien hallinta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I09 · Sovita ylläpito vaihteleviin sääoloihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I02 · Viivytä ja ohjaa hulevesiä turvallisesti",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I03 · Ota sopeutuminen kaavoitukseen ja rakentamisen ohjaukseen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I07 · Vähennä tuulen ja lumikuormien haittoja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L05 · Hyödynnä säävaroituksia kunnossapidossa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I05 · Vähennä kunnan tilojen ylilämpenemistä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I06 · Lisää varjoa ja elinvoimaista kasvillisuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I09 · Sovita ylläpito vaihteleviin sääoloihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I03 · Ota sopeutuminen kaavoitukseen ja rakentamisen ohjaukseen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I06 · Lisää varjoa ja elinvoimaista kasvillisuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M01 · Monipuolista kunnan metsiä kasvupaikan mukaan",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M02 · Sovita metsänhoidon menetelmät ja ajoitus",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N03 · Kartoita ja torju haitallisia vieraslajeja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N01 · Turvaa elinympäristöt ja niiden yhteydet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E03 · Arvioi hajautettu energia ja varastointi",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E05 · Kehitä bioenergian toimitusvarmuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E06 · Arvioi vesivoiman sopeutumistarpeet toimijan kanssa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E01 · Varmista kriittisten kohteiden varavoima",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M04 · Kehitä korjuuta roudattomiin oloihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E03 · Arvioi hajautettu energia ja varastointi",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E04 · Varaudu kulutuspiikkeihin ja selvitä hukkalämmön käyttö",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L05 · Hyödynnä säävaroituksia kunnossapidossa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E01 · Varmista kriittisten kohteiden varavoima",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E02 · Edistä sähköverkon ja laitteiden säävarmuutta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E04 · Varaudu kulutuspiikkeihin ja selvitä hukkalämmön käyttö",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "E07 · Sovita energiahankkeet luontoarvoihin",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "G02 · Varaa resurssit ja vertaile kustannuksia",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V01 · Turvaa varavesi ja vedenjakelu häiriöissä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V02 · Suojaa veden laatu ja vedenottamot",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V04 · Päivitä pohjavesien suojelun toimet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V05 · Suunnittele vedet koko valuma-alueella",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I01 · Kartoita hulevesien ongelmat ja päivitä suunnitelma",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I02 · Viivytä ja ohjaa hulevesiä turvallisesti",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I03 · Ota sopeutuminen kaavoitukseen ja rakentamisen ohjaukseen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I08 · Suunnittele lumen varastointi ja sulamisvesien hallinta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I03 · Ota sopeutuminen kaavoitukseen ja rakentamisen ohjaukseen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V04 · Päivitä pohjavesien suojelun toimet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V05 · Suunnittele vedet koko valuma-alueella",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N02 · Arvioi soiden ja turvetuotantoalueiden ennallistaminen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A01 · Vahvista peltojen kasvukuntoa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A03 · Yhdistä kastelu, kuivatus ja vesien suojelu",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V06 · Arvioi tulvasuojauksen tarve ja vaikutukset",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V01 · Turvaa varavesi ja vedenjakelu häiriöissä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V02 · Suojaa veden laatu ja vedenottamot",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V04 · Päivitä pohjavesien suojelun toimet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V05 · Suunnittele vedet koko valuma-alueella",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N01 · Turvaa elinympäristöt ja niiden yhteydet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V05 · Suunnittele vedet koko valuma-alueella",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V08 · Kunnosta vesistöjä ja vähennä kuormitusta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T05 · Hyödynnä muuttuvien matkailukausien mahdollisuudet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T01 · Vahvista reittien säänkestävyyttä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H04 · Paranna pimeän ajan valaistusta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T03 · Seuraa jääoloja ja tiedota turvallisesta käytöstä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "I04 · Suojaa rakennukset kosteudelta ja sään rasituksilta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "L02 · Vahvista alempaa tieverkkoa ja yksityisteitä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T02 · Kehitä vähälumisten talvien vaihtoehtoja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T01 · Vahvista reittien säänkestävyyttä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "H04 · Paranna pimeän ajan valaistusta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T04 · Varaudu maastopaloihin ja myrskyihin ulkoilualueilla",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T01 · Vahvista reittien säänkestävyyttä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T04 · Varaudu maastopaloihin ja myrskyihin ulkoilualueilla",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "T01 · Vahvista reittien säänkestävyyttä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N06 · Ota asukkaat mukaan luonnonhoitoon",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V05 · Suunnittele vedet koko valuma-alueella",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "V06 · Arvioi tulvasuojauksen tarve ja vaikutukset",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N07 · Lisää tietoa herkkien lajien muutoksista",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "M03 · Kartoita metsätuhot ja sovi jälkitoimista",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N05 · Hoida perinnebiotooppeja ja kulttuurimaisemia",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "G01 · Tunnista riskit ja sovi työn vastuut",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N02 · Arvioi soiden ja turvetuotantoalueiden ennallistaminen",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N03 · Kartoita ja torju haitallisia vieraslajeja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N04 · Ehkäise vieraslajien leviäminen maamassojen mukana",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N05 · Hoida perinnebiotooppeja ja kulttuurimaisemia",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "N06 · Ota asukkaat mukaan luonnonhoitoon",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "A04 · Vahvista kasvitautien ja tuholaisten hallintaa",
+        "properties": {}
+      }
+    ]
+  },
+  {
+    "view": "yritys-profile",
+    "nodes": [
+      {
+        "role": "status",
+        "name": "",
+        "properties": {
+          "live": "polite",
+          "atomic": true
+        }
+      },
+      {
+        "role": "button",
+        "name": "Tyhjennä oma arvio",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Yrityksen ilmastoriskit",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "01 Toiminta ja riippuvuudet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "02 Mikä voi häiritä?",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "03 Vaikutus liiketoimintaan",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "04 Sopivat toimet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "05 Oma toimintalista",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Mistä yrityksesi toiminta riippuu?",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Jatka: Mikä voi häiritä? →",
+        "properties": {}
+      },
+      {
+        "role": "checkbox",
+        "name": "En osaa vielä rajata – näytä kaikki 18 kysymystä",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "heading",
+        "name": "Liiketoiminta ensin.",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Kokeile valmista tilannetta",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Luontomatkailuyritys",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Valmistava yritys",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Yritys tai arvioinnin nimi Vapaaehtoinen; enintään 60 merkkiä.",
+        "description": "Vapaaehtoinen; enintään 60 merkkiä.",
+        "properties": {}
+      },
+      {
+        "role": "combobox",
+        "name": "Toimiala",
+        "value": "Valitse tai jatka ilman toimialaa",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Toimitilat, piha tai varasto",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Tuotanto, koneet, kalusto tai laitteet",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Kylmäketju tai jäähdytys",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Toiminta tarvitsee vettä",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Ulkotyö tai ulkona palveleminen",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Ihmisten tai tavaran kuljetukset",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Lumesta, pakkasesta tai jäästä riippuva toiminta",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Luontokohteet, vesistöt tai luonnontuotteet",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Metsätalous tai puuraaka-aine",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Viljely tai eläintuotanto",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Luonnon jäällä toimiva palvelu tai työ",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "checkbox",
+        "name": "Säästä riippuva sesonki",
+        "description": "Toimialan vaihtaminen päivittää ehdotetut riippuvuudet, kun et ole vielä muokannut niitä itse. Itse tekemäsi valinnat säilyvät toimialaa vaihtaessa. Voit palauttaa toimialan ehdotukset erillisellä painikkeella. Kaikki riippuvuudet ovat valittavissa toimialasta riippumatta. Tarkastele myös kalustoa, tiloja ja kumppaneita tarpeen mukaan.",
+        "properties": {
+          "checked": "false"
+        }
+      }
+    ]
+  },
+  {
+    "view": "yritys-questions",
+    "nodes": [
+      {
+        "role": "status",
+        "name": "",
+        "properties": {
+          "live": "polite",
+          "atomic": true
+        }
+      },
+      {
+        "role": "button",
+        "name": "Tyhjennä oma arvio",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Yrityksen ilmastoriskit",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "01 Toiminta ja riippuvuudet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "02 Mikä voi häiritä?",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "03 Vaikutus liiketoimintaan",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "04 Sopivat toimet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "05 Oma toimintalista",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Mitkä sää- ja ilmasto-olosuhteet voivat häiritä yrityksesi toimintaa?",
+        "properties": {
+          "focused": true
+        }
+      },
+      {
+        "role": "button",
+        "name": "← Toiminta ja riippuvuudet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Jatka: Vaikutus liiketoimintaan →",
+        "properties": {}
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriötä on jo koettu",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Häiriö on mahdollinen",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Tarvitaan lisätietoa",
+        "properties": {
+          "checked": "false"
+        }
+      },
+      {
+        "role": "radio",
+        "name": "Ei tunnistettua vaikutusta",
+        "properties": {
+          "checked": "true"
+        }
+      },
+      {
+        "role": "combobox",
+        "name": "Miten tähän häiriöön on varauduttu? Kuljetusten katkeaminen Suunnitelma voi olla esimerkiksi sovittu toimintaohje. Sen olemassaolo ei vielä osoita, että kaikki tarvittavat toimet on tehty.",
+        "value": "Suunnitelma on olemassa",
+        "description": "Suunnitelma voi olla esimerkiksi sovittu toimintaohje. Sen olemassaolo ei vielä osoita, että kaikki tarvittavat toimet on tehty.",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "combobox",
+        "name": "Miten tähän häiriöön on varauduttu? Lumi- ja jääkausi Suunnitelma voi olla esimerkiksi sovittu toimintaohje. Sen olemassaolo ei vielä osoita, että kaikki tarvittavat toimet on tehty.",
+        "value": "Varautumista ei vielä ole",
+        "description": "Suunnitelma voi olla esimerkiksi sovittu toimintaohje. Sen olemassaolo ei vielä osoita, että kaikki tarvittavat toimet on tehty.",
+        "properties": {
+          "expanded": false
+        }
+      },
+      {
+        "role": "combobox",
+        "name": "Miten tähän häiriöön on varauduttu? Kysyntä ja sesonki Suunnitelma voi olla esimerkiksi sovittu toimintaohje. Sen olemassaolo ei vielä osoita, että kaikki tarvittavat toimet on tehty.",
+        "value": "Varautumista ei vielä ole",
+        "description": "Suunnitelma voi olla esimerkiksi sovittu toimintaohje. Sen olemassaolo ei vielä osoita, että kaikki tarvittavat toimet on tehty.",
+        "properties": {
+          "expanded": false
+        }
+      }
+    ]
+  },
+  {
+    "view": "yritys-plan",
+    "nodes": [
+      {
+        "role": "status",
+        "name": "",
+        "properties": {
+          "live": "polite",
+          "atomic": true
+        }
+      },
+      {
+        "role": "button",
+        "name": "Tyhjennä oma arvio",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Yrityksen ilmastoriskit",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "01 Toiminta ja riippuvuudet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "02 Mikä voi häiritä?",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "03 Vaikutus liiketoimintaan",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "04 Sopivat toimet",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "05 Oma toimintalista",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Tee arvioinnista ensimmäinen toimintalista",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Tulosta / tallenna PDF",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Lataa toimintalista Excelinä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Lataa toimintalista tekstinä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Lataa koko arvio tekstinä",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Muuta toimenpidevalintoja",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "← Sopivat toimet",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "A12 · Sovi vaihtoehtoinen kuljetustapa",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Poista Sovi vaihtoehtoinen kuljetustapa",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "A17 · Suunnittele vaihtoehto lumikaudelle",
+        "properties": {}
+      },
+      {
+        "role": "button",
+        "name": "Poista Suunnittele vaihtoehto lumikaudelle",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Oma huomio toimintalistalle Enintään 200 merkkiä.",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Ensimmäinen tehtävä Enintään 160 merkkiä; tarkenna omalle yritykselle.",
+        "value": "Saavutettavuustesti - yrityksen oma toimi",
+        "properties": {
+          "focused": true
+        }
+      },
+      {
+        "role": "textbox",
+        "name": "Vastuuhenkilö / kumppani",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Tavoiteaika / seuraava tarkistus",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Ensimmäinen tehtävä Enintään 160 merkkiä; tarkenna omalle yritykselle.",
+        "value": "Sovitaan ensimmäinen käytännön tehtävä: suunnittele vaihtoehto lumikaudelle.",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Vastuuhenkilö / kumppani",
+        "properties": {}
+      },
+      {
+        "role": "textbox",
+        "name": "Tavoiteaika / seuraava tarkistus",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "Luontomatkailuyritys (esimerkki)",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "1. Tärkeimmät tunnistetut vaikutukset",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "2. Vielä selvitettävää",
+        "properties": {}
+      },
+      {
+        "role": "heading",
+        "name": "3. Yrityksen valitsemat ensitoimet",
+        "properties": {}
+      }
+    ]
+  }
+]

@@ -30,6 +30,30 @@ check(questionsView().includes('data-readiness="Q06"'),'native labelled prepared
 check(profileView().indexOf('id="company"')<profileView().indexOf('<small id="company-hint"'),'name hint below input');
 check(planView().includes('data-excel')&&planView().includes('data-plan-text'),'download controls');
 `);
+// Regression: native Excel table definitions, including empty and one-table exports.
+function packageParts(bytes){
+ const data=Buffer.from(bytes),parts=new Map();let offset=0;
+ while(data.readUInt32LE(offset)===0x04034b50){
+  const size=data.readUInt32LE(offset+18),n=data.readUInt16LE(offset+26),extra=data.readUInt16LE(offset+28),start=offset+30+n+extra;
+  parts.set(data.toString('utf8',offset+30,offset+30+n),data.toString('utf8',start,start+size));offset=start+size;
+ }
+ return parts;
+}
+const parts=packageParts(run('window.ActionWorkbook.make(planRows())'));
+const sheet=parts.get('xl/worksheets/sheet1.xml');
+assert(!sheet.includes('<mergeCell'));
+assert(sheet.includes('<tableParts count="2">'));
+for(const [i,name] of [[1,'TunnistetutVaikutukset'],[2,'ValitutEnsitoimet']]){
+ const t=parts.get(`xl/tables/table${i}.xml`);
+ assert(t.includes(`displayName="${name}"`)&&t.includes('<tableColumns count="7">'));
+ assert(parts.get('xl/worksheets/_rels/sheet1.xml.rels').includes(`../tables/table${i}.xml`));
+}
+assert(sheet.includes('=1+1')&&!sheet.includes('<f>'));
+const empty=packageParts(run('window.ActionWorkbook.make([{cells:["Otsikko"],kind:"title"}])'));
+assert(!empty.get('xl/worksheets/sheet1.xml').includes('<tableParts'));
+const one=packageParts(run('window.ActionWorkbook.make([{cells:["Toimenpide","Tehtävä"],kind:"header"},{cells:["A01","Tehtävä"]}])'));
+assert(one.get('xl/tables/table1.xml').includes('ref="A1:B2"'));
+console.log('PASS: native Excel tables, no merged cells, literal values and empty/one-table variants.');
 // Optional temporary output for independent package/XML validation.
 if(process.argv[2])fs.writeFileSync(process.argv[2],run('window.ActionWorkbook.make(planRows())'));
 const mockEl={textContent:'',innerHTML:'',value:0},listeners={};

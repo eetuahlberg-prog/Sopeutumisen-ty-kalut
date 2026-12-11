@@ -1,13 +1,13 @@
 # Yrityksen ilmastoriskit – lähteet ja sisältörakenne
 
-Ensimmäinen demo, 11.9.2026. Yrityksen oman liiketoiminnan keskustelutyökalu. Ei kuntatyökalun sisällön uudelleenkäyttöä. Tässä dokumentoidaan kaikki 18 varsinaista kysymystä ja 26 mahdollista toimenpidettä. Sanamuodot, kohdentaminen ja ensimmäiset askeleet ovat tätä demoa varten tehtyjä sovelluksia, eivät suoria lainauksia tai lähteiden validoimia suosituksia.
+Ensimmäinen versio, 11.9.2026. Yrityksen oman liiketoiminnan keskustelutyökalu. Ei kuntatyökalun sisällön uudelleenkäyttöä. Tässä dokumentoidaan kaikki 18 varsinaista kysymystä ja 26 mahdollista toimenpidettä. Sanamuodot, kohdentaminen ja ensimmäiset askeleet ovat tätä työkalua varten tehtyjä sovelluksia, eivät suoria lainauksia tai lähteiden validoimia suosituksia.
 
 ## Lähteiden tehtävät
 
 - **PK:** [Pohjois-Karjalan ilmastonmuutokseen sopeutumisen tiekartta](https://pohjois-karjala.fi/wp-content/uploads/2025/04/Pohjois-Karjalan-ilmastonmuutokseen-sopeutumisen-tiekartta.pdf), 2025. Maakunnan fyysiset riskit: PDF 9–22; sopeutumisen keinot: 26–32. Seutuliitteen työpajatarpeet (96) tukevat vesihuollon, toimitilojen ja logistiikan tarkastelua. Aluehavainto ei todista yksittäisen yrityksen altistumista. Meritulvaa ei sovelleta paikallisriskinä. Myrskyä käsitellään tunnistettuna vaarana, ei kaikissa paikoissa voimistuvana trendinä.
 - **IA:** [ILMASTOARVO – opas yritysten ilmastoriskien arviointiin](https://www.helsinki.fi/assets/drupal/2026-02/ILMASTOARVO%202026.pdf), Juhola, Tikkakoski, Toikka ja Käyhkö, Uudenmaan liitto / Helsingin yliopisto, 2026. Arvoketju ja riippuvuudet: PDF 3–6; vaikutusten merkittävyys: 7; tiedon puutteet: 8; omat vaikutusmahdollisuudet ja hallinta: 9; fyysisten riskien esimerkit: 11–12.
 - Virallisuus tarkistettu [Helsingin yliopiston VILKKU-sivulta](https://www.helsinki.fi/fi/tutkimusryhmat/kaupunkiymparistopolitiikka/vilkku-ilmastoarvo-opas) ja [julkaisutietueesta](https://researchportal.helsinki.fi/fi/publications/ilmastoarvo-opas-yritysten-ilmastoriskien-arviointiin/). Käytetty käyttäjän osoittamaa 19-sivuista vuoden 2026 PDF:ää.
-- Ulkoasu: [Pohjois-Karjalan brändikirja](https://pohjois-karjala.fi/markkinointi/pohjois-karjala_bra%cc%88ndikirja/), PDF 14 (typografia) ja 16 (värit). Ubuntu ja punainen/valkoinen/musta, keltainen tiedonpuutteen tukivärinä. Otsikkofonttien kaupallisia tiedostoja ei toimitettu; käyttöliittymän otsikotkin ovat Ubuntulla. EU-tunnus on käyttäjän alkuperäinen valkoinen PNG punaisella taustalla.
+- Ulkoasu: [Pohjois-Karjalan brändikirja](https://pohjois-karjala.fi/markkinointi/pohjois-karjala_bra%cc%88ndikirja/), PDF 14 (typografia) ja 16 (värit). Nykyinen yritystyökalu käyttää Corbel-fonttia (varafontit Segoe UI ja Arial) ja sinistä #75C9DA. Ylätunnisteessa käytetään mustia tunnuksia. Katso [ulkoasun ylläpito](../../docs/ULKOASU.md).
 
 ## Arviointilogiikka ja rajaukset
 

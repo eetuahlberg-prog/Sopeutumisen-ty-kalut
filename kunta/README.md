@@ -4,6 +4,8 @@ Kuntien työkalu on osa [Sopeutumisen työkalut](../README.md) -sivustoa. Se aut
 
 Työkalun sisältöpohjana ovat Pohjois-Karjalan ilmastonmuutokseen sopeutumisen tiekartta ja sen seutukuntaliite (2025). Kunnan tilanteen perusteella muodostuvat ehdotukset ovat valmistelun apuvälineitä: toteutuksen tarkoituksenmukaisuus arvioidaan kunnassa erikseen.
 
+Nykyinen käyttöliittymäversio: **2.1.1**.
+
 ## Toiminnot
 
 - Kunnan tilanteen arviointi ja esimerkkikunnan kokeilu.

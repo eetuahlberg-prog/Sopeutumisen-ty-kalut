@@ -1,5 +1,5 @@
 const BANK = {
-  "version": "2.1",
+  "version": "2.1.1",
   "sourceYear": 2025,
   "actions": [
     {

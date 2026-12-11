@@ -4,7 +4,7 @@
    This file is loaded last: its selectors intentionally override legacy styles.
 */
 :root {
-  --red: #75C9DA; /* The legacy primary-color token in style.css */
+  --primary: #75C9DA;
   --link: #12556B;
   --business-blue: #75C9DA;
   --business-blue-deep: #12556B;
@@ -17,35 +17,15 @@
   --suite-reset-hover: #E6F6FA;
 }
 
-/* The original, single-color header remains the same size and structure. */
-.masthead { background: #75C9DA; color: #101D24; }
-.masthead .product { border-left-color: rgba(0, 0, 0, .34); }
-.masthead .product a,
-.masthead .product span { color: #101D24; }
-.masthead .identity > img,
-.masthead .eu {
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-  padding: 0;
-  object-fit: contain;
-}
 /* EU wordmark is horizontal; preserve the original aspect ratio. */
 .masthead .eu { width: 270px; height: auto; max-width: 35vw; }
 
 .suite-nav-home { color: var(--business-blue-deep); }
-.suite-reset {
-  background: #fff;
-  color: var(--business-blue-deep);
-  border: 1px solid var(--business-blue-deep);
-}
-.suite-reset:hover { background: var(--business-blue-tint); }
 
 /* Light brand blue is paired with dark type to retain readable contrast. */
 .primary {
   background: var(--business-blue);
-  border-color: var(--business-blue);
+  border-color: var(--business-blue-deep);
   color: var(--business-blue-ink);
 }
 .secondary { color: var(--business-blue-ink); }
@@ -93,3 +73,6 @@
   .primary, .action { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .report-credit img { width: 160px; height: auto; }
 }
+
+/* Aktiivisen vaiheen tunniste erottuu myös vaaleasta taustasta. */
+.steps button[aria-current="step"] { border-bottom-color: var(--business-blue-deep); }
