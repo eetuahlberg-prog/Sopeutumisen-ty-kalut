@@ -4,7 +4,7 @@ Kuntien työkalu on osa [Sopeutumisen työkalut](../README.md) -sivustoa. Se aut
 
 Työkalun sisältöpohjana ovat Pohjois-Karjalan ilmastonmuutokseen sopeutumisen tiekartta ja sen seutukuntaliite (2025). Kunnan tilanteen perusteella muodostuvat ehdotukset ovat valmistelun apuvälineitä: toteutuksen tarkoituksenmukaisuus arvioidaan kunnassa erikseen.
 
-Nykyinen käyttöliittymäversio: **2.1.1**.
+**Versio 2.1.3** · 14.12.2026 · [Muutosloki](../CHANGELOG.md)
 
 ## Toiminnot
 
@@ -23,7 +23,11 @@ Nykyinen käyttöliittymäversio: **2.1.1**.
 
 Vastaukset säilyvät vain avoimen sivun muistissa. Tallenna suunnitelma ennen sivulta poistumista. Työkalu ei lähetä vastauksia palvelimelle.
 
-**Julkaisu ja ylläpito:** Kuntien työkalua ei julkaista erillisenä repositoriona, vaan yhteisen sivuston `/kunta/`-hakemistossa. Ks. [yhteinen README](../README.md) ja [julkaisuohje](../GITHUB-JULKAISUOHJE.md).
+## Kävijäseuranta ja tietosuoja
+
+Työkalu käyttää aloitussivun ja toisen työkalun kanssa yhteistä Matomo-tunnusta **172**. Kävijäseuranta käynnistyy tiedostosta `../matomo.js`. Työkalu ei liitä arvioinnin vastauksia seurantakutsuihin. [Tietosuojaseloste](../tietosuoja.html) avautuu työkalusta uuteen välilehteen. [Matomon asetukset ja seurannan tarkistaminen](../README.md#matomo).
+
+Kuntien työkalu julkaistaan yhteisen sivuston `kunta/`-hakemistossa. Katso [yhteinen ylläpito-ohje](../README.md#ylläpito).
 
 ## Yhteinen ylätunniste ja vastuuhuomautus
 

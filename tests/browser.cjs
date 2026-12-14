@@ -37,11 +37,43 @@ async function main() {
       const base = origin + (width === 320 ? '/Sopeutumisen-ty-kalut/' : '/');
       const page = await browser.newPage({ viewport: { width, height: 1000 } });
       const requests = new Set(), errors = [], failed = [];
+      const matomoHost = 'https://analytics.meitadev.fi/';
+      let trackerLoads = 0, blockTracker = false;
+      await page.context().route(matomoHost + '**', async route => {
+        if (route.request().url() === matomoHost + 'matomo.js') {
+          trackerLoads++;
+          if (blockTracker) return route.abort('blockedbyclient');
+          return route.fulfill({ contentType: 'application/javascript', body: 'window.__matomoStub = true;' });
+        }
+        return route.abort();
+      });
       page.on('request', r => requests.add(r.url()));
       page.on('pageerror', e => errors.push(e.message));
       page.on('response', r => { if (r.status() >= 400) failed.push(`${r.status()} ${r.url()}`); });
       page.on('dialog', d => d.accept());
 
+      async function checkTracker() {
+        await page.waitForFunction(() => window.__matomoStub === true);
+        assert.deepEqual(await page.evaluate(() => window._paq), [
+          ['trackPageView'], ['enableLinkTracking'],
+          ['setTrackerUrl', 'https://analytics.meitadev.fi/matomo.php'], ['setSiteId', '172']
+        ]);
+        assert.equal(await page.locator('script[src="' + matomoHost + 'matomo.js"]').count(), 1);
+      }
+      async function checkNotice(field) {
+        const before = await field.inputValue();
+        const link = page.locator('.feedback-links a[href="../tietosuoja.html"]');
+        assert.equal(await link.getAttribute('target'), '_blank');
+        assert.equal(await link.getAttribute('rel'), 'noopener noreferrer');
+        const count = trackerLoads;
+        const [notice] = await Promise.all([page.waitForEvent('popup'), link.click()]);
+        await notice.waitForLoadState('load');
+        assert.equal(notice.url(), base + 'tietosuoja.html');
+        assert.equal(await notice.evaluate(() => window.opener === null && !window._paq), true);
+        assert.equal(trackerLoads, count);
+        await notice.close();
+        assert.equal(await field.inputValue(), before);
+      }
       async function scan(label) {
         // CDP evaluation does not change or disable the page's CSP.
         await page.evaluate(axe.source);
@@ -100,10 +132,13 @@ async function main() {
       await page.keyboard.press('Enter');
       await focusIs('sisalto');
       await scan('home');
+      await checkTracker();
+      assert.equal(await page.locator('.feedback-links a[href="./tietosuoja.html"]').count(), 1);
       await page.screenshot({ path: path.join(output, `${width}-home.png`), fullPage: true });
       await checkFeedback('.feedback-links');
       await page.locator('a[href="./kunta/"]').click();
       await scan('kunta-profile');
+      await checkTracker();
       await checkFeedback('.feedback-links');
       await page.locator('#municipality').selectOption({ label: 'Kontiolahti' });
       await page.locator('input[name="water"][value="yes"]').focus();
@@ -122,6 +157,8 @@ async function main() {
       await owner.fill('=1+1');
       await page.locator('[data-key="text"]').first().fill('Testi <b>kirjaus</b> & ääkköset');
       await scan('kunta-plan');
+      await checkNotice(owner);
+      await checkTracker();
       const csv = await download('#csv', 'kunta.csv');
       assert(csv.includes("'=1+1"), 'CSV formulas must be neutralised');
       assert(csv.includes('Testi <b>kirjaus</b> & ääkköset'));
@@ -142,6 +179,7 @@ async function main() {
 
       await page.goto(base + 'yritys/');
       await scan('yritys-profile');
+      await checkTracker();
       await checkFeedback('.feedback-links');
       await page.locator('#industry').selectOption('tourism');
       const feature = page.locator('[data-feature]').first();
@@ -158,6 +196,8 @@ async function main() {
       await page.locator('[data-key="owner"]').first().fill('=1+1');
       await page.locator('[data-key="task"]').first().fill('Testi <b>kirjaus</b> & ääkköset');
       await page.locator('#note').fill('Muista tarkistaa vastuut.');
+      await checkNotice(page.locator('#note'));
+      await checkTracker();
       assert((await page.locator('#report-preview').textContent()).includes('Testi <b>kirjaus</b> & ääkköset'));
       assert.equal(await page.locator('#report-preview b').filter({ hasText: 'kirjaus' }).count(), 0);
       await download('[data-excel]', 'yritys.xlsx');
@@ -170,6 +210,7 @@ async function main() {
       for (const name of ['sources', 'accessibility']) {
         await keyboardClick(`[data-page="${name}"]`, 'view-title');
         await scan('yritys-' + name);
+        if (name === 'sources') assert((await page.locator('#workspace').innerText()).includes('versio 1.2.3'));
       }
       assert(page.url().endsWith('#saavutettavuus'));
       await checkFeedback('section.panel');
@@ -180,16 +221,27 @@ async function main() {
       assert.equal(await page.locator('#company').inputValue(), '');
       assert.equal(await page.locator('#industry').inputValue(), '');
 
+      assert.equal(trackerLoads, 3, 'one Matomo script request per main page');
       await page.goto(base + 'saavutettavuus.html');
       await scan('accessibility-statement');
       await checkFeedback('main');
       await page.screenshot({ path: path.join(output, `${width}-saavutettavuus.png`), fullPage: true });
+      await page.goto(base + 'tietosuoja.html');
+      await scan('privacy');
+      assert(await page.getByRole('heading', { name: 'Tietosuojaseloste', exact: true }).isVisible());
+      assert.equal(trackerLoads, 3, 'no tracking on either statement page');
+      await page.screenshot({path: path.join(output, width + '-tietosuoja.png'), fullPage:true});
+      assert(await page.locator('a[href="https://www.pohjois-karjala.fi/tietosuoja/"]').isVisible());
       const external = [...requests].filter(u => !u.startsWith(origin + '/'));
-      assert.deepEqual(external, [], 'normal application use has no external resource requests');
+      assert(external.includes(matomoHost + 'matomo.js'), 'Matomo script requested');
+      assert.deepEqual(external.filter(u => u !== matomoHost + 'matomo.js'), [], 'no unexpected external resource requests');
       assert.deepEqual(errors, [], 'no uncaught application errors');
       assert.deepEqual(failed, [], 'all site resources load');
       assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length), 0);
 
+      // Check the production entry page's CSP (not the stricter privacy page).
+      await page.goto(base);
+      await checkTracker();
       // Controlled no-network check: abort any request if the policy regresses.
       let networkAttempts = 0;
       await page.route('https://example.invalid/**', route => { networkAttempts++; return route.abort(); });
@@ -198,9 +250,25 @@ async function main() {
       });
       assert(blocked);
       assert.equal(networkAttempts, 0, 'CSP blocks the connection before networking');
+      // A tracking blocker must not break navigation, example inputs or downloads.
+      blockTracker = true;
+      const beforeBlock = trackerLoads;
+      await page.goto(base);
+      await page.locator('a[href="./kunta/"]').click();
+      await page.locator('#example').click();
+      await page.locator('[data-add]').first().click();
+      await page.locator('[data-tab="plan"]').click();
+      assert((await download('#download', 'kunta-blocked.txt')).includes('2.1.3'));
+      await page.goto(base + 'yritys/');
+      await page.locator('[data-example="tourism"]').click();
+      await page.locator('#step-4').click();
+      await download('[data-excel]', 'yritys-blocked.xlsx');
+      assert.equal(trackerLoads, beforeBlock + 3);
+      assert.equal(await page.evaluate(() => !!window.__matomoStub), false);
+      assert.deepEqual(errors, [], 'no app errors when the tracker is blocked');
       await page.close();
     }
-    console.log(`PASS: ${results.length} view checks; keyboard, CSV/TXT/XLSX/PDF exports, escaping, no external requests, CSP.`);
+    console.log(`PASS: ${results.length} view checks; keyboard, CSV/TXT/XLSX/PDF exports, escaping, only mocked Matomo external script, CSP.`);
   } finally {
     fs.writeFileSync(path.join(output, 'checks.json'), JSON.stringify(results, null, 2));
     await browser.close();

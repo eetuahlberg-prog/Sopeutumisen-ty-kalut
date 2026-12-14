@@ -4,7 +4,9 @@ Yritysten työkalu on osa [Sopeutumisen työkalut](../README.md) -sivustoa. Sen 
 
 Työkalussa on toimialaan ja valittuihin riippuvuuksiin mukautuva arviointi. Se toimii alustavan riskienhallinnan ja keskustelun tukena, eikä korvaa yksityiskohtaista riskianalyysiä. Menetelmän lähdeperusta ja rajaukset kuvataan tiedostossa [LAHTEET-JA-RAKENNE.md](research/LAHTEET-JA-RAKENNE.md).
 
-Nykyinen käyttöliittymäversio: **1.2.1**. Tutkimushakemiston `rakenne.json` on 11.9.2026 päivätty historiallinen aineistokuvaus, ei sovelluksen nykyinen tietolähde. Käytössä oleva aineisto on `data.js`.
+**Versio 1.2.3** · 14.12.2026 · [Muutosloki](../CHANGELOG.md)
+
+Tutkimushakemiston `rakenne.json` on 11.9.2026 päivätty historiallinen aineistokuvaus, ei sovelluksen nykyinen tietolähde. Käytössä oleva aineisto on `data.js`.
 
 ## Toiminnot
 
@@ -26,7 +28,11 @@ Nykyinen käyttöliittymäversio: **1.2.1**. Tutkimushakemiston `rakenne.json` o
 
 Vastaukset säilyvät vain avoimen sivun muistissa. Tallenna toimintalista tai arvio ennen sivulta poistumista. Työkalu ei lähetä vastauksia palvelimelle.
 
-**Julkaisu ja ylläpito:** Yritysten työkalua ei julkaista erillisenä repositoriona, vaan yhteisen sivuston `/yritys/`-hakemistossa. Ks. [yhteinen README](../README.md) ja [julkaisuohje](../GITHUB-JULKAISUOHJE.md).
+## Kävijäseuranta ja tietosuoja
+
+Työkalu käyttää aloitussivun ja toisen työkalun kanssa yhteistä Matomo-tunnusta **172**. Kävijäseuranta käynnistyy tiedostosta `../matomo.js`. Työkalu ei liitä arvioinnin vastauksia seurantakutsuihin. [Tietosuojaseloste](../tietosuoja.html) avautuu työkalusta uuteen välilehteen. [Matomon asetukset ja seurannan tarkistaminen](../README.md#matomo).
+
+Yritysten työkalu julkaistaan yhteisen sivuston `yritys/`-hakemistossa. Katso [yhteinen ylläpito-ohje](../README.md#ylläpito).
 
 ## Yhteinen ylätunniste ja vastuuhuomautus
 

@@ -1,5 +1,5 @@
 window.MODEL = {
-  "version": "1.2.1",
+  "version": "1.2.3",
   "date": "2026-10-12",
   "sources": {
     "PK": {

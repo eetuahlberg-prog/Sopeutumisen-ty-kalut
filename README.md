@@ -2,27 +2,46 @@
 
 Pohjois-Karjalan maakuntaliiton Ilmastovisio-hankkeen verkkotyökalut kuntien ja yritysten ilmastonmuutokseen sopeutumisen tueksi.
 
-**[Avaa työkalut](https://eetuahlberg-prog.github.io/Sopeutumisen-ty-kalut/)**
+**[Avaa työkalut](https://sopeutuminen.pohjois-karjala.fi/)**
+
+[Kuntien työkalu](https://sopeutuminen.pohjois-karjala.fi/kunta/) · [Yritysten työkalu](https://sopeutuminen.pohjois-karjala.fi/yritys/) · [Tietosuojaseloste](https://sopeutuminen.pohjois-karjala.fi/tietosuoja.html)
 
 | Työkalu | Käyttö | Viennit |
 | --- | --- | --- |
-| [Kuntien sopeutuminen (2.1.1)](kunta/) | Kunnan tilanteen kartoitus, 65 toimenpiteen pankki ja oman suunnitelman kokoaminen. Pohjana maakunnan sopeutumisen tiekartta ja seutukuntaliite (2025). | TXT, CSV ja selaimen tulostus / PDF |
-| [Yrityksen ilmastoriskit (1.2.1)](yritys/) | Toiminnan riippuvuudet, 18 arviointikysymystä ja enintään kolmen ensitoimen lista. | XLSX, TXT ja selaimen tulostus / PDF |
+| [Kuntien sopeutuminen (2.1.3)](kunta/) | Kunnan tilanteen kartoitus, 65 toimenpiteen pankki ja oman suunnitelman kokoaminen. Pohjana maakunnan sopeutumisen tiekartta ja seutukuntaliite (2025). | TXT, CSV ja selaimen tulostus / PDF |
+| [Yrityksen ilmastoriskit (1.2.3)](yritys/) | Toiminnan riippuvuudet, 18 arviointikysymystä ja enintään kolmen ensitoimen lista. | XLSX, TXT ja selaimen tulostus / PDF |
 
 Kummassakin työkalussa on kuvitteellinen esimerkki. Ehdotukset tukevat valmistelua eivätkä korvaa kohdekohtaista riskien arviointia. Yritystyökalu ei laske riskien todennäköisyyksiä tai päästöjä.
 
 ## Vastaukset ja tietosuoja
 
-- Vastaukset käsitellään vain avoimen sivun muistissa. Ne eivät siirry palvelimelle.
-- Sivun päivittäminen, sulkeminen tai poistuminen työkalusta voi hävittää vastaukset. Tallenna tulos tiedostoksi ennen poistumista. Vientitiedostoa ei voi tuoda takaisin jatkomuokkausta varten.
-- Sovellus ei käytä evästeitä, analytiikkaa, käyttäjätilejä tai pysyvää selaintallennusta.
-- Fontit ovat laitteen omia fontteja (Corbel, Segoe UI, Arial). Google Fontsia tai muita ulkoisia fonttipalveluja ei käytetä.
-- HTML-sivujen Content Security Policy rajaa resurssilataukset omaan alkuperään ja estää sovelluksen verkkoyhteydet (`connect-src 'none'`). Ulkoiset lähdelinkit avautuvat käyttäjän valitessa ne.
-- Julkaisupalvelu käsittelee sivulatausten teknisiä tietoja omien käytäntöjensä mukaisesti. Sovelluksen tiedonkäsittelyä koskevat kuvaukset eivät tarkoita, ettei palvelin pitäisi lokeja.
+Vastaukset säilyvät vain avoimella sivulla. Palvelu ei vaadi kirjautumista eikä tallenna arviota palvelimelle tai selaimen pysyvään muistiin. Tallenna tulos ennen sivun päivittämistä tai sulkemista. Vientitiedostoa ei voi tuoda takaisin jatkomuokkausta varten.
+
+[Tietosuojaseloste](tietosuoja.html) kertoo työkalujen vastauksista, kävijäseurannasta, GitHub Pagesista ja Webropol-kyselystä. Se täydentää [maakuntaliiton tietosuojatietoja](https://www.pohjois-karjala.fi/tietosuoja/). Molemmissa työkaluissa selosteet avautuvat uuteen välilehteen, jotta työ pysyy auki.
+
+## Matomo
+
+Aloitussivu, kuntien työkalu ja yritysten työkalu käyttävät yhteistä Matomo-tunnusta **172**. Sivut erottuvat tilastoissa osoitteidensa perusteella. Työkalun sisäisen vaiheen vaihto ei lähetä uutta sivukatselua.
+
+| Asetus | Arvo |
+| --- | --- |
+| Yhteinen käynnistystiedosto | [matomo.js](matomo.js) |
+| Meitan seurantakirjasto | `https://analytics.meitadev.fi/matomo.js` |
+| Seurantapyyntöjen osoite | `https://analytics.meitadev.fi/matomo.php` |
+| Seuranta | Sivukatselu sekä Matomon tunnistamat ulkoiset linkit ja tiedostolataukset |
+| Seurannan ulkopuolella | Tietosuoja- ja saavutettavuusselosteet |
+
+Työkalut eivät liitä vastauksia, vapaita kirjauksia tai raporttien sisältöä seurantakutsuihin. Kävijätilastoista ei voi päätellä tehtyjen arviointien määrää. Työkalut toimivat myös silloin, kun selain estää analytiikan.
+
+Pääsivujen sisältöturvakäytäntö (CSP) sallii ulkoiset komentosarjat, kuvat ja seurantayhteydet vain Meitan analytiikkapalvelimelle. Fontit tulevat käyttäjän laitteelta.
+
+**Ennen julkaisua** varmista Meitan ja maakuntaliiton kanssa evästeasetukset, IP-osoitteiden käsittely, käsittelyperusteet ja säilytysajat. Tarkista, että selosteet kattavat käytössä olevat asetukset. Seurantakoodi käynnistyy sivun latautuessa. Jos suostumus tarvitaan, kytke lataus suostumuksenhallintaan ennen käyttöönottoa.
+
+**Julkaisun jälkeen** tarkista, että sivuston juuresta löytyvät `index.html`, `matomo.js` ja `tietosuoja.html`. Tarkista, että linkki selosteeseen näkyy kaikilla kolmella sivulla. Sallitun seurannan aikana selaimen verkkonäkymässä Matomon `matomo.php`-pyynnön sivustotunnuksen tulee olla `idsite=172`. Vahvista käynti myös Matomon raporteista.
 
 ## Paikallinen käyttö
 
-Sivusto on tavallista HTML:ää, CSS:ää ja JavaScriptiä. Käännösvaihetta, sovelluspalvelinta tai tuotannon JavaScript-riippuvuuksia ei ole.
+Sivusto toimii staattisena ilman käännösvaihetta. Käynnistä paikallinen esikatselu projektin juuressa. Estä esikatselussa pyynnöt osoitteeseen `analytics.meitadev.fi`, jotta omat kokeilusi eivät kerrytä kävijätilastoa. Automaattinen selaintesti tekee tämän itse.
 
 ```sh
 python3 -m http.server 8000
@@ -30,42 +49,11 @@ python3 -m http.server 8000
 
 Avaa `http://localhost:8000/`. Suhteelliset polut tukevat sekä GitHub Pagesin projektipolkua että oman verkkotunnuksen juurta.
 
-## Testit
+## Ylläpito
 
-Aineiston, arviointilogiikan ja vientien perustarkistukset toimivat Node.js:llä ilman pakettien asennusta:
+Säilytä nykyinen `CNAME` ja hakemistorakenne. Yhteiset tiedostot `matomo.js` ja `tietosuoja.html` sijaitsevat aloitussivun `index.html`-tiedoston vieressä. Molemmilla työkaluilla on lisäksi oma `index.html`, `app.js` ja `data.js` omassa kansiossaan.
 
-```sh
-node yritys/research/check.mjs
-node yritys/research/check-industry.mjs
-node yritys/research/check-exports.mjs
-```
-
-Selaintestit tarkistavat näppäimistökohdistuksen, näkymät, viennit, ulkoiset resurssipyynnöt ja automaattisesti havaittavat saavutettavuusvirheet. Kehitysriippuvuuksia ei ladata verkkosivuston käyttäjälle.
-
-```sh
-npm ci
-npx playwright install chromium
-npm test
-npm run test:browser
-```
-
-Valmiiksi asennetun Chromiumin voi määrittää muuttujalla `CHROMIUM_EXECUTABLE`. Julkaisun manuaaliset tarkistukset ovat tiedostossa [TESTAUS.txt](TESTAUS.txt). Automaattitesti ei korvaa ruudunlukija- tai PDF-rakennetarkistusta. Vientien rajoitukset kuvataan [saavutettavuusselosteessa](saavutettavuus.html). Yritystyökalun XLSX-vienti sisältää nimetyt taulukot ilman yhdistettyjä soluja.
-
-## Rakenne ja ylläpito
-
-| Tiedostot | Sisältö |
-| --- | --- |
-| `index.html`, `style.css`, `assets/` | Yhteinen aloitussivu |
-| `kunta/` | Kuntien näkymät, sovelluslogiikka ja toimenpideaineisto |
-| `yritys/` | Yritysten näkymät, arviointimalli ja Excel-vienti |
-| `shared/` | Yhteinen typografia, ylätunniste ja paluunavigointi |
-| `saavutettavuus.html` | Yhteinen saavutettavuusseloste ja palautekanavat |
-| `tests/` | Sivuston selaintestit ja testitulokset |
-| `SAAVUTETTAVUUSARVIOINTI.md`, `TESTAUS.txt` | Tekninen itsearviointi ja testausohjeet |
-| `CHANGELOG.md` | Muutoshistoria |
-| `yritys/research/` | Yritystyökalun menetelmäkuvaus ja mallin testit |
-
-[Saavutettavuusarviointi](SAAVUTETTAVUUSARVIOINTI.md) · [Testausohjeet](TESTAUS.txt) · [Julkaisuohje](GITHUB-JULKAISUOHJE.md) · [Ulkoasun ylläpito](docs/ULKOASU.md) · [Yritystyökalun menetelmä ja lähteet](yritys/research/LAHTEET-JA-RAKENNE.md)
+[Muutosloki](CHANGELOG.md) · [Saavutettavuusseloste](saavutettavuus.html) · [Tietosuojaseloste](tietosuoja.html)
 
 ## Palaute
 
