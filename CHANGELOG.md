@@ -1,5 +1,9 @@
 # Muutoshistoria
 
+## Palautekanavat – 14.12.2026
+
+- Etusivulta ja molemmista työkaluista pääsee yhteiseen Webropol-kyselyyn. Saavutettavuuspalautteen voi edelleen lähettää sähköpostitse.
+
 ## Kunnat 2.1.1 / yritykset 1.2.1 – 11.12.2026
 
 - Täydentävät saavutettavuuskorjaukset: tekstivälit, suurennettu perusteksti, joustava rivitys, taustakuvan kontrasti, yritysten aktiivisen vaiheen ja painikkeiden reunat.

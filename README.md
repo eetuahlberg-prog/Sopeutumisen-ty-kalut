@@ -49,7 +49,7 @@ npm test
 npm run test:browser
 ```
 
-Valmiiksi asennetun Chromiumin voi määrittää muuttujalla `CHROMIUM_EXECUTABLE`. Julkaisun manuaaliset tarkistukset ovat tiedostossa [TESTAUS.txt](TESTAUS.txt). Automaattitesti ei korvaa ruudunlukija- tai PDF-rakennetarkistusta. Ajantasaiset tulokset ja vientien rajaukset: [TESTAUS.md](TESTAUS.md). Yritystyökalun XLSX-vienti sisältää nimetyt taulukot ilman yhdistettyjä soluja.
+Valmiiksi asennetun Chromiumin voi määrittää muuttujalla `CHROMIUM_EXECUTABLE`. Julkaisun manuaaliset tarkistukset ovat tiedostossa [TESTAUS.txt](TESTAUS.txt). Automaattitesti ei korvaa ruudunlukija- tai PDF-rakennetarkistusta. Vientien rajoitukset kuvataan [saavutettavuusselosteessa](saavutettavuus.html). Yritystyökalun XLSX-vienti sisältää nimetyt taulukot ilman yhdistettyjä soluja.
 
 ## Rakenne ja ylläpito
 
@@ -59,14 +59,18 @@ Valmiiksi asennetun Chromiumin voi määrittää muuttujalla `CHROMIUM_EXECUTABL
 | `kunta/` | Kuntien näkymät, sovelluslogiikka ja toimenpideaineisto |
 | `yritys/` | Yritysten näkymät, arviointimalli ja Excel-vienti |
 | `shared/` | Yhteinen typografia, ylätunniste ja paluunavigointi |
-| `saavutettavuus.html` | Yhteinen saavutettavuusseloste ja palautekanava |
+| `saavutettavuus.html` | Yhteinen saavutettavuusseloste ja palautekanavat |
 | `tests/` | Sivuston selaintestit ja testitulokset |
-| `SAAVUTETTAVUUSARVIOINTI.md`, `TESTAUS.md` | Tekninen itsearviointi, testitulokset ja jatkotarkistukset |
+| `SAAVUTETTAVUUSARVIOINTI.md`, `TESTAUS.txt` | Tekninen itsearviointi ja testausohjeet |
 | `CHANGELOG.md` | Muutoshistoria |
 | `yritys/research/` | Yritystyökalun menetelmäkuvaus ja mallin testit |
 
-[Saavutettavuusarviointi](SAAVUTETTAVUUSARVIOINTI.md) · [Testitulokset](TESTAUS.md) · [Julkaisuohje](GITHUB-JULKAISUOHJE.md) · [Ulkoasun ylläpito](docs/ULKOASU.md) · [Yritystyökalun menetelmä ja lähteet](yritys/research/LAHTEET-JA-RAKENNE.md) · [Julkaisuvalmistelun tarkistus](JULKAISUTARKISTUS.md)
+[Saavutettavuusarviointi](SAAVUTETTAVUUSARVIOINTI.md) · [Testausohjeet](TESTAUS.txt) · [Julkaisuohje](GITHUB-JULKAISUOHJE.md) · [Ulkoasun ylläpito](docs/ULKOASU.md) · [Yritystyökalun menetelmä ja lähteet](yritys/research/LAHTEET-JA-RAKENNE.md)
 
-**Ylläpito ja kaikki palaute:** Eetu Ahlberg, [eetu.ahlberg@pohjois-karjala.fi](mailto:eetu.ahlberg@pohjois-karjala.fi).
+## Palaute
+
+[Anna palautetta työkalujen käytöstä Webropol-kyselyssä](https://link.webropolsurveys.com/S/7FD1600D7C5E4A76). Työkalujen vastaukset eivät siirry kyselyyn.
+
+Ylläpidosta ja saavutettavuuspalautteesta vastaa Eetu Ahlberg, [eetu.ahlberg@pohjois-karjala.fi](mailto:eetu.ahlberg@pohjois-karjala.fi).
 
 Toteutettu Pohjois-Karjalan maakuntaliiton **Ilmastovisio – Uutta kasvua ilmastotyöllä Pohjois-Karjalaan** -hankkeessa. Hanketta rahoitetaan Euroopan unionin oikeudenmukaisen siirtymän rahastosta (JTF).

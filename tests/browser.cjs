@@ -68,6 +68,17 @@ async function main() {
       async function focusIs(id) {
         assert.equal(await page.evaluate(() => document.activeElement.id), id);
       }
+      async function checkFeedback(selector) {
+        const area = page.locator(selector);
+        const link = area.getByRole('link', { name: /Anna palautetta.*Webropol.*uusi välilehti/ });
+        assert(await link.isVisible());
+        assert.equal(await link.getAttribute('href'), 'https://link.webropolsurveys.com/S/7FD1600D7C5E4A76');
+        assert.equal(await link.getAttribute('target'), '_blank');
+        assert.equal(await link.getAttribute('rel'), 'noopener noreferrer');
+        if (selector !== '.feedback-links') {
+          assert(await area.locator('a[href="mailto:eetu.ahlberg@pohjois-karjala.fi"]').isVisible());
+        }
+      }
       async function keyboardClick(selector, target) {
         await page.locator(selector).focus();
         await page.keyboard.press('Enter');
@@ -90,9 +101,10 @@ async function main() {
       await focusIs('sisalto');
       await scan('home');
       await page.screenshot({ path: path.join(output, `${width}-home.png`), fullPage: true });
-      assert.equal(await page.locator('.feedback-links a[href^="mailto:"]').getAttribute('href'), 'mailto:eetu.ahlberg@pohjois-karjala.fi');
+      await checkFeedback('.feedback-links');
       await page.locator('a[href="./kunta/"]').click();
       await scan('kunta-profile');
+      await checkFeedback('.feedback-links');
       await page.locator('#municipality').selectOption({ label: 'Kontiolahti' });
       await page.locator('input[name="water"][value="yes"]').focus();
       await page.keyboard.press('Space');
@@ -126,9 +138,11 @@ async function main() {
       await scan('kunta-sources');
       await keyboardClick('#accessibility-link', 'view-heading');
       await scan('kunta-accessibility');
+      await checkFeedback('section.panel');
 
       await page.goto(base + 'yritys/');
       await scan('yritys-profile');
+      await checkFeedback('.feedback-links');
       await page.locator('#industry').selectOption('tourism');
       const feature = page.locator('[data-feature]').first();
       await feature.focus();
@@ -158,6 +172,7 @@ async function main() {
         await scan('yritys-' + name);
       }
       assert(page.url().endsWith('#saavutettavuus'));
+      await checkFeedback('section.panel');
       await keyboardClick('#step-0', 'view-title');
       assert.equal(new URL(page.url()).hash, '', 'stage navigation clears informational hash');
       await keyboardClick('[data-example="industry"]', 'view-title');
@@ -167,6 +182,7 @@ async function main() {
 
       await page.goto(base + 'saavutettavuus.html');
       await scan('accessibility-statement');
+      await checkFeedback('main');
       await page.screenshot({ path: path.join(output, `${width}-saavutettavuus.png`), fullPage: true });
       const external = [...requests].filter(u => !u.startsWith(origin + '/'));
       assert.deepEqual(external, [], 'normal application use has no external resource requests');
